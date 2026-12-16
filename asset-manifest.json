@@ -1,0 +1,24 @@
+{
+  "files": {
+    "main.css": "/accueil/static/css/main.f481b403.css",
+    "main.js": "/accueil/static/js/main.4a5ffe70.js",
+    "static/js/453.8a9bd8ee.chunk.js": "/accueil/static/js/453.8a9bd8ee.chunk.js",
+    "static/media/automne.png": "/accueil/static/media/automne.bca5eb01ecaee910c92a.png",
+    "static/media/assorties.png": "/accueil/static/media/assorties.322cc18f9ea764699bb0.png",
+    "static/media/rose.png": "/accueil/static/media/rose.5eb1890ab0ef7d08d059.png",
+    "static/media/portee.png": "/accueil/static/media/portee.3f69f3123a299c4e7c16.png",
+    "static/media/saloon.png": "/accueil/static/media/saloon.4f54febd5364dd498a69.png",
+    "static/media/texas.png": "/accueil/static/media/texas.7e3b9f5e5127acaaf6e4.png",
+    "static/media/dos.png": "/accueil/static/media/dos.c629d728598fd0305ba5.png",
+    "static/media/plage.png": "/accueil/static/media/plage.ceb2f28c030a31b6d4ea.png",
+    "static/media/logo.png": "/accueil/static/media/logo.0f5f4dd246de1d722bb3.png",
+    "index.html": "/accueil/index.html",
+    "main.f481b403.css.map": "/accueil/static/css/main.f481b403.css.map",
+    "main.4a5ffe70.js.map": "/accueil/static/js/main.4a5ffe70.js.map",
+    "453.8a9bd8ee.chunk.js.map": "/accueil/static/js/453.8a9bd8ee.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f481b403.css",
+    "static/js/main.4a5ffe70.js"
+  ]
+}
